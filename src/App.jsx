@@ -7,7 +7,7 @@ import Summary from './components/Summary'
 function App() {
 
   return (
-    < div className="bg-gray-900 h-screen">
+    < div className="bg-blue-100 h-screen">
       <Summary />
     </div>
   )
